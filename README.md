@@ -1,8 +1,13 @@
+
 ## Hola, soy JEAN MICHAEL
 
 * Soy estudiante de la carrera de Ingenieria Estadistica e Informatica
-
-* Lenguajes: '.py', '.jl', '.R', '.cpp', '.php'
+# 💻 Tecnologías
+![Python](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Julia](https://img.shields.io/badge/julia-9558B2?style=for-the-badge&logo=julia&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![C++](https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![PHP](https://img.shields.io/badge/php-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 # Estadisticas
 
